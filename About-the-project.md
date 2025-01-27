@@ -1,3 +1,3 @@
-### This pack is my way to contribute to a game I love so much.
-### I can see the game evolving to new grounds and I wanna be part of it, hopefully this github repo can help a lot of people and provide the smoothest transition for any player coming from 1.8.9.
+### This texture pack is my way to contribute to a server I love so much.
+### I can see Skyblock evolving to new grounds and I wanna be part of it, hopefully this github repo can help a lot of people and provide the smoothest transition for any player coming from 1.8.9.
 ### This is a side project for me, but it has been a very fun journey, I learned a lot since I started and I'm looking to improve this pack by a lot.
