@@ -6,4 +6,4 @@
 * ### [Requirements](https://github.com/lordmujin/luma-mix21/wiki/Requirements)
 * ### [Mod List](https://github.com/lordmujin/luma-mix21/wiki/Mod-List)
 * ### [About the project](https://github.com/lordmujin/luma-mix21/wiki/About-the-project)
-* ### Credits
+* ### [Credits](https://github.com/lordmujin/luma-mix21/wiki/Credits)
