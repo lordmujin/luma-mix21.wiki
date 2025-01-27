@@ -4,6 +4,6 @@
 
 * ### [Why play on 1.21](https://github.com/lordmujin/luma-mix21/wiki/Why-play-on-1.21)
 * ### [Requirements](https://github.com/lordmujin/luma-mix21/wiki/Requirements)
-* ### Mod List
+* ### [Mod List](https://github.com/lordmujin/luma-mix21/wiki/Mod-List)
 * ### About the project
 * ### Credits
