@@ -1,5 +1,5 @@
-# This texture wasn't possible without the best creators making texture packs for the Skyblock game mode. 
-## I have made some, but few textures, the real heroes are the ones listed bellow, I just made a port from their textures to the Firmament CIT structure
+# This texture pack wasn't possible without the best creators making textures for the Skyblock game mode. 
+## I have made some, but few textures, the real heroes are the ones listed bellow, I just made a port from their textures to the Firmament CIT format.
 
 ## Base Minecraft textures:
 * ### BetterVanillaBuilding: https://bettervanillabuilding.com (love this pack) 
