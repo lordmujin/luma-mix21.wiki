@@ -4,6 +4,7 @@
 ## Base Minecraft textures:
 * ### BetterVanillaBuilding: https://bettervanillabuilding.com (love this pack) 
 * ### Mandala's GUI: https://modrinth.com/resourcepack/mandalas-gui-dark-mode (coolest GUI I've seen in a while) 
+* ### Famous Real Paintings: https://modrinth.com/resourcepack/famous-real-paintings (a different touch to paintings)
 
 ## Hypixel textures:
 * ### Hypixel+: https://modrinth.com/resourcepack/hypixel-plus (most textures of items come from here) 
